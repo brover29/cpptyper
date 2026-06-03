@@ -1,0 +1,76 @@
+body {
+    background-color: black;
+    color : #cdd6f4;
+    font-family: 'Courier New', Courier, monospace;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;   
+}
+.hidden {
+    display: none !important;
+}
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 30px 0;
+}
+
+.stat-box {
+    background-color: #313244;
+    padding: 20px 40px;
+    border-radius: 8px;
+    min-width: 120px;
+}
+
+.stat-value {
+    display: block;
+    font-size: 48px;
+    font-weight: bold;
+    color: #a6e3a1; /* Зеленый цвет для цифр */
+}
+
+.stat-label {
+    color: #6c7086;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.container {
+    text-align: center;
+    max-width: 800px;
+}
+h1 {
+    color: #f5c2e7;
+    margin-bottom: 30px;
+}
+#type-area {
+    font-size: 24px;
+    letter-spacing: 2px;
+    background-color: #313244;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 1.5;
+    white-space: pre-wrap; 
+    text-align: left;     
+    word-break: break-all;
+}
+.letter {
+    color: #6c7086;
+}
+.correct {
+    color: #a6e3a1;
+}
+.incorrect {
+    color: #f38ba8; 
+    background-color: rgba(243, 139, 168, 0.2);
+}
+.letter.current{
+    border-left: 2px solid #f5c2e7;
+    animation : blink 1s infinite;
+}
+@keyframes blink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #f5c2e7; }
+}
